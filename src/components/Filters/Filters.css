@@ -1,0 +1,93 @@
+.filters-sidebar {
+  width: 240px;
+  min-width: 240px;
+  background: white;
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+  align-self: flex-start;
+  position: sticky;
+  top: 96px;
+  overflow: hidden;
+}
+
+.filters-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.filters-header h3 { font-size: 16px; font-weight: 600; }
+.clear-all-btn {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-section {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.filter-section h4 {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-dark);
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+.brands-list { max-height: 160px; }
+
+.filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--text-medium);
+  padding: 2px 0;
+}
+.filter-checkbox input { accent-color: var(--primary); width: 16px; height: 16px; cursor: pointer; }
+.filter-checkbox:hover span { color: var(--primary); }
+
+.price-presets { margin-bottom: 12px; display: flex; flex-direction: column; gap: 8px; }
+.custom-price {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+.custom-price input {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 13px;
+  width: 70px;
+  outline: none;
+}
+.custom-price input:focus { border-color: var(--primary); }
+.custom-price span { color: var(--text-light); font-size: 12px; }
+.go-btn {
+  padding: 6px 12px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .filters-sidebar { display: none; }
+}
